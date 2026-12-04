@@ -1,0 +1,39 @@
+# Drop this into .github/workflows/ of an infrastructure repo. It runs the
+# advisor against a real account every Monday and fails the run when there is
+# money on the table, which is the only reminder that reliably gets read.
+name: weekly-rightsize
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write # for the OIDC role assumption below
+
+jobs:
+  advise:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install 'aws-ec2-rightsize-advisor[aws] @ git+https://github.com/moveeeax/aws-ec2-rightsize-advisor'
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.RIGHTSIZE_READONLY_ROLE }}
+          aws-region: eu-central-1
+
+      # Exit 1 means "there are recommendations", so the job is red when the
+      # account drifts and green when it does not.
+      - name: Advise
+        run: |
+          aws-ec2-rightsize-advisor \
+            --region eu-central-1 \
+            --days 30 \
+            --min-savings 25 \
+            --evidence

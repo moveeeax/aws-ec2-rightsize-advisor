@@ -1,0 +1,927 @@
+{
+  "note": "bundled subset; refresh with --refresh-types for live API data",
+  "size_ladder": [
+    "nano",
+    "micro",
+    "small",
+    "medium",
+    "large",
+    "xlarge",
+    "2xlarge",
+    "4xlarge",
+    "8xlarge",
+    "12xlarge",
+    "16xlarge",
+    "24xlarge",
+    "32xlarge",
+    "48xlarge"
+  ],
+  "successors": {
+    "t2": "t3",
+    "m5": "m6i",
+    "m5a": "m6a",
+    "m6i": "m7i",
+    "c5": "c6i",
+    "c5a": "c6a",
+    "c6i": "c7i",
+    "r5": "r6i",
+    "r5a": "r6a",
+    "r6i": "r7i"
+  },
+  "fixed_equivalent": {
+    "t2": "m6i",
+    "t3": "m6i",
+    "t3a": "m6a",
+    "t4g": "m7g"
+  },
+  "types": {
+    "c5.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 96.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5.large": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5a.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 96.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5a.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5a.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5a.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5a.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5a.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5a.large": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c5a.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6a.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 96.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6a.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6a.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6a.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6a.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6a.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6a.large": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6a.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6i.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 96.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6i.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6i.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6i.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6i.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6i.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6i.large": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c6i.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c7i.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 96.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c7i.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c7i.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c7i.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c7i.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c7i.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c7i.large": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "c7i.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5a.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5a.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5a.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5a.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5a.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5a.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5a.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m5a.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6a.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6a.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6a.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6a.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6a.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6a.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6a.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6a.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6i.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6i.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6i.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6i.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6i.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6i.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6i.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m6i.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m7i.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 192.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m7i.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m7i.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m7i.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m7i.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m7i.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m7i.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "m7i.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 512.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 768.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5.large": {
+      "vcpu": 2,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5a.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5a.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 512.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5a.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 768.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5a.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5a.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5a.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5a.large": {
+      "vcpu": 2,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r5a.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6a.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6a.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 512.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6a.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 768.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6a.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6a.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6a.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6a.large": {
+      "vcpu": 2,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6a.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6i.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6i.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 512.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6i.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 768.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6i.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6i.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6i.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6i.large": {
+      "vcpu": 2,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r6i.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r7i.12xlarge": {
+      "vcpu": 48,
+      "memory_gib": 384.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r7i.16xlarge": {
+      "vcpu": 64,
+      "memory_gib": 512.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r7i.24xlarge": {
+      "vcpu": 96,
+      "memory_gib": 768.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r7i.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 64.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r7i.4xlarge": {
+      "vcpu": 16,
+      "memory_gib": 128.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r7i.8xlarge": {
+      "vcpu": 32,
+      "memory_gib": 256.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r7i.large": {
+      "vcpu": 2,
+      "memory_gib": 16.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "r7i.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 32.0,
+      "burstable": false,
+      "baseline_cpu": null
+    },
+    "t2.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": true,
+      "baseline_cpu": 40.0
+    },
+    "t2.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": true,
+      "baseline_cpu": 30.0
+    },
+    "t2.medium": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": true,
+      "baseline_cpu": 20.0
+    },
+    "t2.micro": {
+      "vcpu": 1,
+      "memory_gib": 1.0,
+      "burstable": true,
+      "baseline_cpu": 10.0
+    },
+    "t2.nano": {
+      "vcpu": 1,
+      "memory_gib": 0.5,
+      "burstable": true,
+      "baseline_cpu": 5.0
+    },
+    "t2.small": {
+      "vcpu": 1,
+      "memory_gib": 2.0,
+      "burstable": true,
+      "baseline_cpu": 20.0
+    },
+    "t2.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": true,
+      "baseline_cpu": 40.0
+    },
+    "t3.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": true,
+      "baseline_cpu": 40.0
+    },
+    "t3.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": true,
+      "baseline_cpu": 30.0
+    },
+    "t3.medium": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": true,
+      "baseline_cpu": 20.0
+    },
+    "t3.micro": {
+      "vcpu": 2,
+      "memory_gib": 1.0,
+      "burstable": true,
+      "baseline_cpu": 10.0
+    },
+    "t3.nano": {
+      "vcpu": 2,
+      "memory_gib": 0.5,
+      "burstable": true,
+      "baseline_cpu": 5.0
+    },
+    "t3.small": {
+      "vcpu": 2,
+      "memory_gib": 2.0,
+      "burstable": true,
+      "baseline_cpu": 20.0
+    },
+    "t3.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": true,
+      "baseline_cpu": 40.0
+    },
+    "t3a.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": true,
+      "baseline_cpu": 40.0
+    },
+    "t3a.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": true,
+      "baseline_cpu": 30.0
+    },
+    "t3a.medium": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": true,
+      "baseline_cpu": 20.0
+    },
+    "t3a.micro": {
+      "vcpu": 2,
+      "memory_gib": 1.0,
+      "burstable": true,
+      "baseline_cpu": 10.0
+    },
+    "t3a.nano": {
+      "vcpu": 2,
+      "memory_gib": 0.5,
+      "burstable": true,
+      "baseline_cpu": 5.0
+    },
+    "t3a.small": {
+      "vcpu": 2,
+      "memory_gib": 2.0,
+      "burstable": true,
+      "baseline_cpu": 20.0
+    },
+    "t3a.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": true,
+      "baseline_cpu": 40.0
+    },
+    "t4g.2xlarge": {
+      "vcpu": 8,
+      "memory_gib": 32.0,
+      "burstable": true,
+      "baseline_cpu": 40.0
+    },
+    "t4g.large": {
+      "vcpu": 2,
+      "memory_gib": 8.0,
+      "burstable": true,
+      "baseline_cpu": 30.0
+    },
+    "t4g.medium": {
+      "vcpu": 2,
+      "memory_gib": 4.0,
+      "burstable": true,
+      "baseline_cpu": 20.0
+    },
+    "t4g.micro": {
+      "vcpu": 2,
+      "memory_gib": 1.0,
+      "burstable": true,
+      "baseline_cpu": 10.0
+    },
+    "t4g.nano": {
+      "vcpu": 2,
+      "memory_gib": 0.5,
+      "burstable": true,
+      "baseline_cpu": 5.0
+    },
+    "t4g.small": {
+      "vcpu": 2,
+      "memory_gib": 2.0,
+      "burstable": true,
+      "baseline_cpu": 20.0
+    },
+    "t4g.xlarge": {
+      "vcpu": 4,
+      "memory_gib": 16.0,
+      "burstable": true,
+      "baseline_cpu": 40.0
+    }
+  }
+}

@@ -1,0 +1,76 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install
+        run: python -m pip install -e '.[dev]'
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Test
+        run: pytest
+
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: python -m pip install .
+
+      - name: Findings exit 1
+        run: |
+          set +e
+          aws-ec2-rightsize-advisor --dry-run-from fixtures/account.json --days 30
+          code=$?
+          set -e
+          test "$code" -eq 1 || { echo "expected exit 1, got $code"; exit 1; }
+
+      - name: Clean account exits 0
+        run: aws-ec2-rightsize-advisor --dry-run-from fixtures/clean-account.json --days 30
+
+      - name: Window below the minimum is rejected
+        run: |
+          set +e
+          aws-ec2-rightsize-advisor --dry-run-from fixtures/account.json --days 3
+          code=$?
+          set -e
+          test "$code" -eq 2 || { echo "expected exit 2, got $code"; exit 1; }
+
+      - name: Replay is byte-identical
+        run: |
+          aws-ec2-rightsize-advisor --dry-run-from fixtures/account.json --days 30 --format json > a.json
+          aws-ec2-rightsize-advisor --dry-run-from fixtures/account.json --days 30 --format json > b.json
+          diff -u a.json b.json
+
+      - name: Bundled type table is up to date
+        run: |
+          python scripts/gen_instance_types.py
+          git diff --exit-code src/ec2rightsize/data/instance-types.json

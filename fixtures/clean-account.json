@@ -1,0 +1,30 @@
+{
+  "_comment": "Two instances, both sized within thresholds. Used to prove the clean path exits 0.",
+  "now": "2026-12-04T12:00:00Z",
+  "region": "eu-central-1",
+  "window_days": 30,
+  "period_seconds": 300,
+  "prices": {"c6i.2xlarge": 0.34, "c7i.2xlarge": 0.357, "m6i.large": 0.0952, "m7i.large": 0.0999},
+  "instances": [
+    {
+      "instance_id": "i-0d0b2c6d4e9f15780",
+      "instance_type": "c6i.2xlarge",
+      "launch_time": "2025-12-19T09:00:00Z",
+      "tags": {"Name": "encoder-1"},
+      "cpu_avg": 47.0, "cpu_p95": 62.5, "cpu_max": 91.0,
+      "net_in_avg": 12000000, "net_out_avg": 15000000,
+      "mem_used_percent_p95": 44.0,
+      "datapoints": 8640
+    },
+    {
+      "instance_id": "i-0e1c3d7e5f0a26891",
+      "instance_type": "m6i.large",
+      "launch_time": "2026-01-04T09:00:00Z",
+      "tags": {"Name": "worker-1"},
+      "cpu_avg": 38.0, "cpu_p95": 52.0, "cpu_max": 74.0,
+      "net_in_avg": 2400000, "net_out_avg": 1900000,
+      "mem_used_percent_p95": 51.0,
+      "datapoints": 8640
+    }
+  ]
+}
