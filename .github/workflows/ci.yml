@@ -64,10 +64,15 @@ jobs:
           set -e
           test "$code" -eq 2 || { echo "expected exit 2, got $code"; exit 1; }
 
+      # A fixture with findings exits 1, and GitHub runs composite steps under
+      # `bash -e`, so the non-zero exit has to be tolerated explicitly or the
+      # step aborts before the diff ever runs.
       - name: Replay is byte-identical
         run: |
+          set +e
           aws-ec2-rightsize-advisor --dry-run-from fixtures/account.json --days 30 --format json > a.json
           aws-ec2-rightsize-advisor --dry-run-from fixtures/account.json --days 30 --format json > b.json
+          set -e
           diff -u a.json b.json
 
       - name: Bundled type table is up to date
